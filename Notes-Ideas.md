@@ -1,0 +1,3 @@
+- Create a new folder in root director called nodejs-api-cli
+- When the app is created, we can add it to this place. 
+- Make user test the app here... and we can create an OS application to clean all data in nodejs-api-cli files or the same nodejs-api-cli installed application can be used to delete that. 
